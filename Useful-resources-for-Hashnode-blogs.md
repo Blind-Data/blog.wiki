@@ -38,7 +38,7 @@ This is where the main article text starts.
 
 ### Article tags
 
-The article tags are available on [Hashnode's repo](https://github.com/Hashnode/support/blob/main/misc/tags.json) (value next to `"name"` object). A total number of 3 to 5 tags is considered ideal.
+The article tags are available on [Hashnode's repo](https://github.com/Hashnode/support/blob/main/misc/tags.json) (value next to `"slug"` object). A total number of 3 to 5 tags is considered ideal.
 
 ### Article cover photo
 
